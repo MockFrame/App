@@ -30,7 +30,7 @@ MockFrame is a native iOS app that helps developers and designers create polishe
 
 ## Download
 
-Available on the [App Store](https://apps.apple.com/app/mockframe).
+Available on the App Store.
 
 ## Support
 
@@ -49,7 +49,7 @@ Read our full [Privacy Policy](Privacy.md).
 ## Contact
 
 - **Email**: [mockframe.app@proton.me]
-- **Issues**: [GitHub Issues](https://github.com/yourusername/mockframe/issues)
+- **Issues**: [GitHub Issues](https://github.com/MockFrame/App/issues)
 
 ## License
 
