@@ -60,8 +60,8 @@ Ensure you're selecting PNG format for maximum quality. JPEG compression may red
 
 ## System Requirements
 
-- iOS 14.0 or later
-- iPhone or iPad
+- iOS 17.0 or later
+- iPhone
 
 ## Contact
 
