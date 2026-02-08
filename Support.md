@@ -69,7 +69,7 @@ For additional support or to report issues:
 
 **Email**: [mockframe.app@proton.me]
 
-**GitHub Issues**: [github.com/yourusername/mockframe/issues](https://github.com/MockFrame/App/issues)
+**GitHub Issues**: [https://github.com/MockFrame/App/issues](https://github.com/MockFrame/App/issues)
 
 ## Version History
 
