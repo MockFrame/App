@@ -25,7 +25,7 @@ MockFrame is a native iOS app that helps developers and designers create polishe
 
 ## Requirements
 
-- iOS 14.0 or later
+- iOS 17.0 or later
 - iPhone or iPad
 
 ## Download
